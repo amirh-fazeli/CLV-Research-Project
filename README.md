@@ -37,7 +37,7 @@ The eleven-notebook workflow compares Restricted and Full feature sets, with and
 └── venue.txt
 ```
 
-This tree summarizes the submission files and computational folders; generated files are not individually listed. `project_tree.txt` is a temporary directory listing used for review and is not required for execution or submission.
+This tree summarizes the submission files and computational folders; generated files are not individually listed.
 
 ## Setup (Windows)
 
