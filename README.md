@@ -19,8 +19,8 @@ The eleven-notebook workflow compares Restricted and Full feature sets, with and
 ├── paper/
 │   ├── CLV_Research_Paper.pdf
 │   ├── CLV_Research_Paper_LaTeX.zip
-│   └── CLV_Supplementary_Metrics.pdf
-│   ├── Reference_Paper.pdf
+│   ├── CLV_Supplementary_Metrics.pdf
+│   └── Reference_Paper.pdf
 ├── presentation/
 │   └── CLV_Presentation.pptx
 ├── results/                     # Numbered experiment output directories
