@@ -1,0 +1,18 @@
+{
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "executable": "C:\\Users\\elnaa\\OneDrive\\Desktop\\CLV_prediction\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.2.0",
+    "lifetimes": "0.11.3",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "jupyterlab": "4.6.7",
+    "ipykernel": "7.4.0"
+  },
+  "note": "Environment at export time; historical training versions are not inferred."
+}

@@ -1,0 +1,39 @@
+1. IDENTIFICATION OF AN APPROPRIATE PUBLICATION VENUE
+
+Research title: Evaluating the Transferability of a Hybrid Stacking Ensemble for Customer Lifetime Value Prediction in Grocery Retail
+Authors: Amirhossein Fazeli, Shraddha Gharwade and Tanya Sharma
+Affiliation: Jean Monnet University, Faculty of Science and Technology, Saint-Etienne, France
+
+1.1) Selected venue
+
+Journal of Marketing Analytics (Springer Nature)
+Type: Peer-reviewed academic journal
+Proposed submission type: Original research article
+Website: https://link.springer.com/journal/41270
+
+This journal is appropriate for our work because it publishes applied research on marketing analytics, customer segmentation, customer loyalty, lifecycle management and customer relationship management. Our study evaluates the transferability of a hybrid stacking ensemble for predicting fixed-horizon household revenue as a proxy for customer lifetime value, using the Dunnhumby grocery retail dataset. It compares statistical feature enrichment, machine learning, a standalone deep neural network and simple historical spending benchmarks. The findings are relevant to data-driven customer management and the selection of predictive models in retail.
+
+1.2) Conference track
+
+Not applicable: the selected venue is a journal rather than a conference. An original research article is the appropriate proposed submission type.
+
+1.3) Discovery, reputation and relevance
+
+The venue was identified through a web search for journals publishing work on customer lifetime value prediction, predictive marketing analytics and customer segmentation. The search was followed by a review of the publisher's aims and scope, journal metrics and related published articles, and a cross-check against the independent SCImago Journal & Country Rank database.
+
+Reputation: The official Springer Nature website identifies the journal and reports a 2025 Journal Impact Factor of 5.0. Its aims and scope page describes a double-blind review process. SCImago reports a Q1 ranking for 2025 in the category Economics, Econometrics and Finance (miscellaneous). The quartile is specific to this subject category and ranking system. These are indicators of an established scholarly venue, not a guarantee of acceptance.
+
+Relevance: In addition to the direct match with the journal's stated scope, related articles already published in the journal include:
+- A novel approach to predicting customer lifetime value in B2B SaaS companies (https://doi.org/10.1057/s41270-023-00234-6), which presents a machine learning framework for CLV prediction in another business context.
+- The impact of online purchase behaviour on customer lifetime value (https://doi.org/10.1057/s41270-024-00328-9), which examines the relationship between customer purchasing behaviour and CLV.
+
+These publications demonstrate that the journal addresses both predictive customer value modelling and empirical purchasing-behaviour analysis. Our work contributes an adapted replication in grocery retail, a comparison of linear stacking and standalone DNNs, and evidence that the benefits of statistical feature enrichment depend on the predictive architecture. The study also evaluates a simple historical spending-rate baseline, which is relevant to practical decisions about model complexity.
+
+Before an actual submission, the manuscript would need to be checked against the journal's current author guidelines and its requirements for originality, data availability and formatting.
+
+Verification sources (consulted 10 December 2026):
+[1] Springer Nature, Journal of Marketing Analytics, journal homepage and metrics: https://link.springer.com/journal/41270
+[2] Springer Nature, Aims and scope: https://link.springer.com/journal/41270/aims-and-scope
+[3] SCImago Journal & Country Rank, Journal of Marketing Analytics: https://www.scimagojr.com/journalsearch.php?q=21100834347&tip=sid
+[4] Related CLV prediction article: https://link.springer.com/article/10.1057/s41270-023-00234-6
+[5] Related purchase behaviour article: https://link.springer.com/article/10.1057/s41270-024-00328-9

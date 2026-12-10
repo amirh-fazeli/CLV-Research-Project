@@ -1,0 +1,5 @@
+configuration,feature_set,pca,encoded_columns,output_columns,variance_retained
+Restricted,Restricted,True,137,30,0.950639330620561
+Restricted (no PCA),Restricted,False,137,137,1.0
+Full,Full,True,142,28,0.9509014727363004
+Full (no PCA),Full,False,142,142,1.0

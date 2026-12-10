@@ -1,0 +1,6 @@
+split,cutoff_week,target_start_week,target_end_week
+train,38,39,50
+train,51,52,63
+train,64,65,76
+validation,77,78,89
+test,90,91,102

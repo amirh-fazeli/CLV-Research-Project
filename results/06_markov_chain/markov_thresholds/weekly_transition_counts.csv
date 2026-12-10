@@ -1,0 +1,4 @@
+from_state,active,inactive,dormant
+active,30213,9973,0
+inactive,7146,8345,2207
+dormant,1699,0,10193

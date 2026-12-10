@@ -1,0 +1,28 @@
+# Python environments
+.venv/
+venv/
+
+# Python and Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw datasets
+/data/raw/*
+!/data/raw/.gitkeep
+
+# Generated checkpoints
+/data/intermediate/*
+!/data/intermediate/.gitkeep
+
+# Temporary files
+project_tree.txt
+/results/*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
